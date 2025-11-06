@@ -217,6 +217,7 @@ impl ServerMessage {
 /// Response messages seen from server.
 #[derive(Clone, Debug, Deserialize)]
 #[serde(untagged)]
+#[expect(dead_code)]
 enum ServerPayload {
     Error(ServerError),
     Greeting(ServerGreeting),
